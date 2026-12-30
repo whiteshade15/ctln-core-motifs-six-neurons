@@ -1,0 +1,116 @@
+n=2 classes=3 removed_proper_support=2 removed_full_support=0 candidates=1
+n=2 candidates=1 core_motifs=1 for_all_r=1 depends_on_r=0 never=0
+n=3 classes=16 removed_proper_support=14 removed_full_support=0 candidates=2
+n=3 candidates=2 core_motifs=2 for_all_r=2 depends_on_r=0 never=0
+n=4 classes=218 removed_proper_support=213 removed_full_support=0 candidates=5
+n=4 candidates=5 core_motifs=5 for_all_r=5 depends_on_r=0 never=0
+n=5 classes=9608 removed_proper_support=9563 removed_full_support=0 candidates=45
+n=5 candidates=45 core_motifs=45 for_all_r=37 depends_on_r=8 never=0
+n=6 classes=1540944 removed_proper_support=1536537 removed_full_support=2329 candidates=2078
+n=6 candidates=2078 core_motifs=1638 for_all_r=1068 depends_on_r=570 never=440
+n = 2  core motifs 1
+    all, gluing yes 1
+    gluing: clique 1
+    no bidirectional edge 0
+    prime (no non-trivial module) 1
+    strongly connected 1
+    tournament 0
+    uniform in-degree 1
+    at r=2 (eps=1/4, delta=1/2): 1  r->1: 1  r->inf: 1
+    thresholds (t = r+1, polynomial in t, number of graphs): 0
+    pattern of the region from r=1 to infinity (1 = core motif): [('1', 1)]
+n = 3  core motifs 2
+    all, gluing yes 2
+    gluing: clique 1
+    gluing: cyclic 1
+    no bidirectional edge 1
+    prime (no non-trivial module) 1
+    strongly connected 2
+    tournament 1
+    uniform in-degree 2
+    at r=2 (eps=1/4, delta=1/2): 2  r->1: 2  r->inf: 2
+    thresholds (t = r+1, polynomial in t, number of graphs): 0
+    pattern of the region from r=1 to infinity (1 = core motif): [('1', 2)]
+n = 4  core motifs 5
+    all, gluing yes 5
+    gluing: clique 2
+    gluing: connected 1
+    gluing: cyclic 2
+    no bidirectional edge 1
+    prime (no non-trivial module) 2
+    strongly connected 5
+    tournament 0
+    uniform in-degree 3
+    at r=2 (eps=1/4, delta=1/2): 5  r->1: 5  r->inf: 5
+    thresholds (t = r+1, polynomial in t, number of graphs): 0
+    pattern of the region from r=1 to infinity (1 = core motif): [('1', 5)]
+n = 5  core motifs 45
+    all, gluing no 20
+    all, gluing yes 17
+    by_r, gluing no 8
+    gluing: None 28
+    gluing: clique 5
+    gluing: connected 7
+    gluing: cyclic 5
+    no bidirectional edge 5
+    prime (no non-trivial module) 32
+    strongly connected 45
+    tournament 2
+    uniform in-degree 14
+    at r=2 (eps=1/4, delta=1/2): 37  r->1: 45  r->inf: 37
+    thresholds (t = r+1, polynomial in t, number of graphs): 1
+        2.324718 (1, -3, 2, -1) 8
+    pattern of the region from r=1 to infinity (1 = core motif): [('1', 37), ('10', 8)]
+n = 6  core motifs 1638
+    all, gluing no 882
+    all, gluing yes 186
+    by_r, gluing no 523
+    by_r, gluing yes 47
+    gluing: None 1405
+    gluing: clique 46
+    gluing: connected 171
+    gluing: cyclic 16
+    no bidirectional edge 37
+    prime (no non-trivial module) 1446
+    strongly connected 1638
+    tournament 0
+    uniform in-degree 197
+    at r=2 (eps=1/4, delta=1/2): 1145  r->1: 1627  r->inf: 1077
+    thresholds (t = r+1, polynomial in t, number of graphs): 12
+        2.0830248 (1, -3, 3, -3, 2, -1) 16
+        2.1322419 (1, -2, -1, 2, -1) 19
+        2.2287671 (1, -3, 3, -4, 3, -1) 4
+        2.324718 (1, -3, 2, -1) 444
+        2.4756865 (2, -6, 3, -1) 4
+        2.5050684 (1, -3, 1, 1, -1) 3
+        2.7006172 (1, -4, 5, -5, 3, -1) 9
+        2.7692924 (1, -3, 1, -1) 5
+        3.147899 (1, -4, 3, -1) 50
+        3.3865083 (1, -5, 7, -6, 3, -1) 4
+        3.5115471 (1, -4, 2, -1) 11
+        4.36523 (1, -5, 3, -1) 3
+    pattern of the region from r=1 to infinity (1 = core motif): [('01', 9), ('010', 2), ('1', 1068), ('10', 559)]
+n 2 core motifs 1 roots of the full support inside a core region: 0
+n 3 core motifs 2 roots of the full support inside a core region: 0
+n 4 core motifs 5 roots of the full support inside a core region: 0
+n 5 core motifs 45 roots of the full support inside a core region: 0
+n 6 core motifs 1638 roots of the full support inside a core region: 0
+256c0a3bfe1114d420105c5ee115e425a1db23ace602d5ec0583b14912f69408  core_motifs.csv
+t=2.04181 eps=0.0201 delta=0.0209 float=1627 exact=1627 same_list=True
+t=2.10793 eps=0.0487 delta=0.0540 float=1611 exact=1611 same_list=True
+t=2.18080 eps=0.0766 delta=0.0904 float=1592 exact=1592 same_list=True
+t=2.27704 eps=0.1085 delta=0.1385 float=1588 exact=1588 same_list=True
+t=2.40050 eps=0.1430 delta=0.2003 float=1166 exact=1166 same_list=True
+t=2.49068 eps=0.1646 delta=0.2453 float=1162 exact=1162 same_list=True
+t=2.60314 eps=0.1881 delta=0.3016 float=1159 exact=1159 same_list=True
+t=2.73525 eps=0.2119 delta=0.3676 float=1150 exact=1150 same_list=True
+t=2.95890 eps=0.2448 delta=0.4794 float=1145 exact=1145 same_list=True
+t=3.26750 eps=0.2795 delta=0.6338 float=1095 exact=1095 same_list=True
+t=3.44933 eps=0.2959 delta=0.7247 float=1091 exact=1091 same_list=True
+t=3.93869 eps=0.3299 delta=0.9693 float=1080 exact=1080 same_list=True
+t=3.00000 eps=0.2500 delta=0.5000 float=1145 exact=1145 same_list=True
+t=6.10000 eps=0.4020 delta=2.0500 float=1077 exact=1077 same_list=True
+t=40.30000 eps=0.4873 delta=19.1500 float=1077 exact=1077 same_list=True
+t=3.00000 eps=0.4750 delta=0.9500 float=1145 exact=1145 same_list=True
+t=2.20000 eps=0.0050 delta=0.0060 float=1592 exact=1592 same_list=True
+t=6.10000 eps=0.7798 delta=3.9770 float=1077 exact=1077 same_list=True

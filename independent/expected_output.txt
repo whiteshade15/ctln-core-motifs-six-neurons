@@ -1,0 +1,31 @@
+n=2 classes=3 somme des orbites=4 attendu=4
+polynomes distincts 2
+2 polys 2 facteurs 1 nombres critiques >2 0
+n=2 classes=3 somme des orbites=4 attendu=4
+n=2 noyaux=1 cellules=3 parite KO=0 max critiques/graphe=0
+n=3 classes=16 somme des orbites=64 attendu=64
+polynomes distincts 6
+3 polys 6 facteurs 4 nombres critiques >2 0
+n=3 classes=16 somme des orbites=64 attendu=64
+n=3 noyaux=2 cellules=16 parite KO=0 max critiques/graphe=0
+n=4 classes=218 somme des orbites=4096 attendu=4096
+polynomes distincts 32
+4 polys 32 facteurs 22 nombres critiques >2 2
+n=4 classes=218 somme des orbites=4096 attendu=4096
+n=4 noyaux=5 cellules=234 parite KO=0 max critiques/graphe=1
+n=5 classes=9608 somme des orbites=1048576 attendu=1048576
+polynomes distincts 315
+5 polys 315 facteurs 211 nombres critiques >2 27
+n=5 classes=9608 somme des orbites=1048576 attendu=1048576
+n=5 noyaux=45 cellules=14436 parite KO=0 max critiques/graphe=5
+n=6 classes=1540944 somme des orbites=1073741824 attendu=1073741824
+polynomes distincts 7108
+6 polys 7108 facteurs 4999 nombres critiques >2 785
+n=6 classes=1540944 somme des orbites=1073741824 attendu=1073741824
+n=6 noyaux=1638 cellules=4483234 parite KO=0 max critiques/graphe=15
+ij = i->j 2 csv 1 independent 1 common 1 [] different intervals 0
+ij = i->j 3 csv 2 independent 2 common 2 [] different intervals 0
+ij = i->j 4 csv 5 independent 5 common 5 [] different intervals 0
+ij = i->j 5 csv 45 independent 45 common 45 [] different intervals 0
+ij = i->j 6 csv 1638 independent 1638 common 1638 [] different intervals 0
+core motifs with a degenerate point inside an interval: {}

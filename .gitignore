@@ -1,0 +1,12 @@
+__pycache__/
+*.bin
+e?.json
+m?.json
+r?.txt
+/filter
+independent/classes
+independent/poly*
+independent/rac*.txt
+independent/noyaux*
+independent/nombres*
+out*.txt
